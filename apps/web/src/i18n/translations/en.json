@@ -13293,5 +13293,14 @@
   "f0dd2a6ab5be5bf0": "{status, select, inProgress {Searching pull requests} completed {Searched pull requests} failed {Failed to search pull requests} declined {Declined to search pull requests} stopped {Stopped searching pull requests} other {Searching pull requests}}",
   "0ab16faca23d31b4": "Attach to chat",
   "5fa1bf9356566f49": "Open the chat this capture came from and try again.",
-  "fe58cbefbe807434": "Retry or remove failed file uploads before stashing this prompt"
+  "fe58cbefbe807434": "Retry or remove failed file uploads before stashing this prompt",
+  "af022d42d2d6551a": "Show, hide, or reorder the shortcuts at the bottom of the sidebar.",
+  "d7b9beb462d162dd": "Customize sidebar shortcuts",
+  "d583a9613c91a5ec": "Show {shortcut} in the sidebar",
+  "b1b174ab11e5fb46": "Move {shortcut} up",
+  "6c287929606d048f": "Move {shortcut} down",
+  "d2a108824e5fc8a4": "Sidebar shortcuts",
+  "21a6a76b1ed3a0ed": "Show, hide, or reorder the shortcuts at the bottom of the sidebar.",
+  "844bf691a3a94ad1": "Sidebar shortcuts",
+  "fd467c1f2bca1fcb": "customize show hide reorder footer toolbar buttons pull requests issues usage"
 }

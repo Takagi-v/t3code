@@ -13285,5 +13285,14 @@
   "f0dd2a6ab5be5bf0": "{status, select, inProgress {Pull Requests werden gesucht} completed {Pull Requests gesucht} failed {Suche nach Pull Requests fehlgeschlagen} declined {Suche nach Pull Requests abgelehnt} stopped {Suche nach Pull Requests beendet} other {Pull Requests werden gesucht}}",
   "0ab16faca23d31b4": "An Chat anhängen",
   "5fa1bf9356566f49": "Öffne den Chat, aus dem diese Aufnahme stammt, und versuche es erneut.",
-  "fe58cbefbe807434": "Versuche fehlgeschlagene Datei-Uploads erneut oder entferne sie, bevor du diesen Prompt ablegst"
+  "fe58cbefbe807434": "Versuche fehlgeschlagene Datei-Uploads erneut oder entferne sie, bevor du diesen Prompt ablegst",
+  "af022d42d2d6551a": "Verknüpfungen unten in der Seitenleiste einblenden, ausblenden oder neu anordnen.",
+  "d7b9beb462d162dd": "Verknüpfungen in der Seitenleiste anpassen",
+  "d583a9613c91a5ec": "{shortcut} in der Seitenleiste anzeigen",
+  "b1b174ab11e5fb46": "{shortcut} nach oben verschieben",
+  "6c287929606d048f": "{shortcut} nach unten verschieben",
+  "d2a108824e5fc8a4": "Verknüpfungen in der Seitenleiste",
+  "21a6a76b1ed3a0ed": "Verknüpfungen unten in der Seitenleiste einblenden, ausblenden oder neu anordnen.",
+  "844bf691a3a94ad1": "Verknüpfungen in der Seitenleiste",
+  "fd467c1f2bca1fcb": "anpassen einblenden ausblenden sortieren unten Symbolleiste Schaltflächen Pull Requests Issues Nutzung"
 }

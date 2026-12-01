@@ -13280,5 +13280,14 @@
   "f0dd2a6ab5be5bf0": "{status, select, inProgress {Buscando pull requests} completed {Se buscaron pull requests} failed {No se pudieron buscar pull requests} declined {Se rechazó la búsqueda de pull requests} stopped {Se detuvo la búsqueda de pull requests} other {Buscando pull requests}}",
   "0ab16faca23d31b4": "Adjuntar al chat",
   "5fa1bf9356566f49": "Abre el chat del que procede esta captura e inténtalo de nuevo.",
-  "fe58cbefbe807434": "Reintenta o elimina las cargas de archivos fallidas antes de guardar este prompt"
+  "fe58cbefbe807434": "Reintenta o elimina las cargas de archivos fallidas antes de guardar este prompt",
+  "af022d42d2d6551a": "Muestra, oculta o reordena los accesos directos de la parte inferior de la barra lateral.",
+  "d7b9beb462d162dd": "Personalizar los accesos directos de la barra lateral",
+  "d583a9613c91a5ec": "Mostrar {shortcut} en la barra lateral",
+  "b1b174ab11e5fb46": "Subir {shortcut}",
+  "6c287929606d048f": "Bajar {shortcut}",
+  "d2a108824e5fc8a4": "Accesos directos de la barra lateral",
+  "21a6a76b1ed3a0ed": "Muestra, oculta o reordena los accesos directos de la parte inferior de la barra lateral.",
+  "844bf691a3a94ad1": "Accesos directos de la barra lateral",
+  "fd467c1f2bca1fcb": "personalizar mostrar ocultar reordenar inferior barra de herramientas botones solicitudes de extracción incidencias uso"
 }
