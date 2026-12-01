@@ -412,6 +412,14 @@ export const SETTINGS_SEARCH_ITEMS = [
     ],
   },
   {
+    id: "sidebar-utility-items",
+    title: msg("Sidebar shortcuts"),
+    to: "/settings/appearance",
+    searchTerms: [
+      msg("customize show hide reorder footer toolbar buttons pull requests issues usage"),
+    ],
+  },
+  {
     id: "effort-display",
     title: msg("Effort display"),
     to: "/settings/appearance",

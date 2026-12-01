@@ -5,7 +5,7 @@ import { memo } from "react";
 import { Link, useLocation, useNavigate } from "@tanstack/react-router";
 
 import { useAtomValue } from "@effect/atom-react";
-import { useEnvironmentIdentificationMode } from "../../hooks/useSettings";
+import { useClientSettings, useEnvironmentIdentificationMode } from "../../hooks/useSettings";
 import { shortcutLabelForCommand } from "../../keybindings";
 import {
   navigateHistory,
@@ -36,6 +36,7 @@ import { readPullRequestListPreferences } from "../pullRequest/pullRequestListPr
 import { readIssueListPreferences } from "../issue/issueListPreferences";
 import { IssueGlyph } from "../issue/issuePresentation";
 import { isSidebarUtilityPage, useNavigateToMainApp } from "./mainAppLocation";
+import { resolveSidebarUtilityItems, useSidebarUtilityLabels } from "./sidebarUtilityItems";
 import { SidebarThreadUndoNotice } from "./SidebarThreadUndoNotice";
 import { SidebarHostPressureWarning } from "./SidebarHostPressureWarning";
 import { SidebarProviderUpdatePill } from "./SidebarProviderUpdatePill";
@@ -235,6 +236,9 @@ const SidebarUtilityMenu = memo(function SidebarUtilityMenu() {
   });
   const pullRequestsSupported = usePullRequestsSupported();
   const issuesSupported = useIssuesSupported();
+  const savedItems = useClientSettings((settings) => settings.sidebarUtilityItems);
+  const labels = useSidebarUtilityLabels();
+  const utilityItems = resolveSidebarUtilityItems(savedItems);
   const closeMobileSidebar = () => {
     if (isMobile) {
       setOpenMobile(false);
@@ -257,15 +261,27 @@ const SidebarUtilityMenu = memo(function SidebarUtilityMenu() {
   };
 
   const handleUsageClick = () => {
-    if (isMobile) {
-      setOpenMobile(false);
-    }
+    closeMobileSidebar();
     void navigate({ to: "/usage" });
   };
 
   const handleBackClick = () => {
     closeMobileSidebar();
     void navigateToMainApp();
+  };
+
+  const actions = {
+    pullRequests: {
+      icon: <PullRequestGlyph.pullRequest />,
+      onClick: handlePullRequestsClick,
+      supported: pullRequestsSupported,
+    },
+    issues: {
+      icon: <IssueGlyph.issue />,
+      onClick: handleIssuesClick,
+      supported: issuesSupported,
+    },
+    usage: { icon: <ChartNoAxesColumnIcon />, onClick: handleUsageClick, supported: true },
   };
 
   return (
@@ -286,25 +302,12 @@ const SidebarUtilityMenu = memo(function SidebarUtilityMenu() {
             label={gt("Settings")}
             onClick={handleSettingsClick}
           />
-          {pullRequestsSupported ? (
-            <SidebarUtilityItem
-              icon={<PullRequestGlyph.pullRequest />}
-              label={gt("Pull requests")}
-              onClick={handlePullRequestsClick}
-            />
-          ) : null}
-          {issuesSupported ? (
-            <SidebarUtilityItem
-              icon={<IssueGlyph.issue />}
-              label={gt("Issues", { $context: "sidebar link to the list of issues" })}
-              onClick={handleIssuesClick}
-            />
-          ) : null}
-          <SidebarUtilityItem
-            icon={<ChartNoAxesColumnIcon />}
-            label={gt("Usage")}
-            onClick={handleUsageClick}
-          />
+          {utilityItems.map(({ id, visible }) => {
+            const { icon, onClick, supported } = actions[id];
+            return visible && supported ? (
+              <SidebarUtilityItem key={id} icon={icon} label={labels[id]} onClick={onClick} />
+            ) : null;
+          })}
         </>
       )}
       <SidebarThreadUndoNotice />

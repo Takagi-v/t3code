@@ -13285,5 +13285,14 @@
   "f0dd2a6ab5be5bf0": "{status, select, inProgress {Buscando pull requests} completed {Pull requests buscados} failed {Falha ao buscar pull requests} declined {Busca de pull requests recusada} stopped {Busca de pull requests interrompida} other {Buscando pull requests}}",
   "0ab16faca23d31b4": "Anexar ao chat",
   "5fa1bf9356566f49": "Abra o chat de onde veio esta captura e tente novamente.",
-  "fe58cbefbe807434": "Tente novamente ou remova os uploads de arquivos que falharam antes de guardar este prompt"
+  "fe58cbefbe807434": "Tente novamente ou remova os uploads de arquivos que falharam antes de guardar este prompt",
+  "af022d42d2d6551a": "Mostre, oculte ou reordene os atalhos na parte inferior da barra lateral.",
+  "d7b9beb462d162dd": "Personalizar os atalhos da barra lateral",
+  "d583a9613c91a5ec": "Mostrar {shortcut} na barra lateral",
+  "b1b174ab11e5fb46": "Mover {shortcut} para cima",
+  "6c287929606d048f": "Mover {shortcut} para baixo",
+  "d2a108824e5fc8a4": "Atalhos da barra lateral",
+  "21a6a76b1ed3a0ed": "Mostre, oculte ou reordene os atalhos na parte inferior da barra lateral.",
+  "844bf691a3a94ad1": "Atalhos da barra lateral",
+  "fd467c1f2bca1fcb": "personalizar mostrar ocultar reordenar rodapé barra de ferramentas botões pull requests issues uso"
 }
